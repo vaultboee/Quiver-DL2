@@ -6,6 +6,10 @@
 
 Equip a bow, hold **4**, point at an arrow type and release **4**. You can keep running. The camera stays still while the wheel is open, and the world stays in focus. The regular weapon wheel on **3** remains available.
 
+<p align="center">
+  <img src="assets/quiver-preview.gif" width="512" alt="The Quiver wheel in Dying Light 2 highlights different arrow types and shows the remaining count for each one.">
+</p>
+
 Quiver is an unofficial PC mod for Dying Light 2. Built with the Windows Steam version **1.31.0** for keyboard and mouse. The player download contains a single `.pak` and English and Russian instructions. No loader or background app is required.
 
 ## Install
