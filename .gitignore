@@ -1,0 +1,11 @@
+/dist/
+/src/original/
+/src/mod/
+/src/public-mod/
+__pycache__/
+*.pak
+*.sav
+*.zip
+*.log
+.DS_Store
+Thumbs.db
